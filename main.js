@@ -1,6 +1,8 @@
 import app from "./src/server.js";
 import { connectDB } from "./src/config/db.js";
+import cookieParser from "cookie-parser";
 
+app.use(cookieParser())
 const bootstrap = async () => {
   try {
     await connectDB();

@@ -1,10 +1,12 @@
 import express from "express";
 import path from "node:path";
 import { Blog } from "./model/blog.model.js";
+
 const app = express();
 
 // set the view engine to ejs
 app.use(express.json());
+
 app.use(express.urlencoded({ extended: true }));
 app.set("view engine", "ejs");
 app.set("views", path.join(import.meta.dirname, "views"));

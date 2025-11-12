@@ -1,10 +1,11 @@
-import "dotenv/config";
+import 'dotenv/config';
 
 export const config = {
-  app: {
-    port: process.env.port,
+  jwt: {
+    accessSecret: process.env.JWT_ACCESS_SECRET,
+    refreshSecret: process.env.JWT_REFRESH_SECRET,
   },
-  db: {
-    url: process.env.DB_URI,
-  },
+  app: { port: process.env.PORT },
+  db: { url: process.env.DB_URL },
+  session: {secret: process.env.session_secret}
 };
